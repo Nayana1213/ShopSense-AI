@@ -1,0 +1,44 @@
+[
+  {
+    "id": "KB-101",
+    "title": "Return Policy & Guarantee",
+    "category": "Refunds & Returns",
+    "content": "Our Return Policy allows customers to return any unused, undamaged item in its original packaging within 30 days of delivery for a full refund. To start a return, customers can use our online portal to generate a prepaid shipping label. Return shipping is completely free for all continental US orders. Items returned in damaged or altered condition may be subject to a restocking fee of up to 20%. Promo items, gift cards, and final sale items are not eligible for returns."
+  },
+  {
+    "id": "KB-102",
+    "title": "Refund Timeline & Processing",
+    "category": "Refunds & Returns",
+    "content": "Once your returned item is received and inspected at our warehouse (typically within 2 business days of arrival), we will process your refund. The refund will be credited back to your original payment method. Depending on your bank or credit card issuer, it can take between 5 to 7 business days for the funds to post to your account. You will receive an automated email notification as soon as the refund is initiated from our system."
+  },
+  {
+    "id": "KB-103",
+    "title": "Shipping Options, Times, and Rates",
+    "category": "Shipping & Delivery",
+    "content": "We offer three shipping tiers: 1. Standard Shipping (3-5 business days) is free for all orders over $50, otherwise it costs a flat rate of $4.99. 2. Expedited Shipping (2 business days) is available for $9.99. 3. Overnight Shipping (next business day) is available for $19.99. Orders are processed at our fulfillment warehouse Monday through Friday, excluding public holidays. Orders placed before 1:00 PM EST are shipped out on the same business day."
+  },
+  {
+    "id": "KB-104",
+    "title": "Lost or Missing Deliveries",
+    "category": "Shipping & Delivery",
+    "content": "If your tracking information indicates that your order has been delivered but you cannot find it, please follow these steps: 1. Verify your shipping address on the order confirmation email. 2. Look around the delivery location (porch, side gate, leasing office, neighbors). 3. Wait 36 hours, as carriers sometimes mark packages as 'delivered' prematurely. If your package is still missing after 3 business days of the marked delivery date, contact support immediately. We will open a carrier investigation and either ship a free replacement or issue a full refund."
+  },
+  {
+    "id": "KB-105",
+    "title": "Order Cancellations",
+    "category": "Cancellations",
+    "content": "Customers can cancel an order for a full refund only if the order is still in the 'processing' status and has not been packaged or shipped. Once an order's shipping label is created or the status changes to 'shipped', the order cannot be canceled. In this case, the customer must wait to receive the package and then initiate a standard return. To cancel a processing order, click the 'Cancel Order' button in your customer portal or contact support immediately."
+  },
+  {
+    "id": "KB-106",
+    "title": "Damaged or Defective Goods Policy",
+    "category": "Damaged Items",
+    "content": "If you receive an item that is damaged, defective, or broken upon arrival, we sincerely apologize. We stand by our products with a 100% satisfaction guarantee. To resolve this, we will immediately ship a brand-new replacement at no additional cost, or issue a full refund, whichever you prefer. We do not require you to return the damaged item. However, to prevent fraud, we require customers to provide a clear photo of the damaged product and its packaging when contacting support."
+  },
+  {
+    "id": "KB-107",
+    "title": "Warranty and Product Support",
+    "category": "Warranty",
+    "content": "All electronic and ergonomic products purchased from our store are covered by a 1-Year Limited Manufacturer Warranty. This warranty covers any defects in materials or workmanship under normal use during the warranty period. It does not cover accidental damage, wear and tear, or unauthorized modifications. To make a warranty claim, please provide your order ID and a brief description of the issue to our technical support team."
+  }
+]
